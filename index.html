@@ -405,11 +405,11 @@ legend{font-weight:600;font-size:.93rem;margin-bottom:.45rem}
 <section class="inner pad" id="compare">
 <div class="kicker">Seller calculator</div>
 <h2>How much would you keep?</h2>
-<p>Compare a cash offer with a traditional sale after repairs and selling costs.</p>
+<p>See how much you could keep by selling as-is instead of paying for repairs, cleanup and agent fees.</p>
 <div class="estimator">
-<div class="inputs"><div class="toolrow"><h3>Sale estimates</h3><button id="example" type="button">Try an example</button></div>
+<div class="inputs"><div class="toolrow"><h3>Sale estimates</h3><button id="example" type="button">Try a fixer-upper example</button></div>
 <div class="amounts">
-<label>Expected sale price with an agent<input inputmode="numeric" placeholder="$0"></label>
+<label>Agent sale price after repairs<input inputmode="numeric" placeholder="$0"></label>
 <label>Repairs and cleanup<input inputmode="numeric" placeholder="$0"></label>
 <label>Agent fees and other selling costs<input inputmode="numeric" placeholder="$0"></label>
 <label>Cash offer<input inputmode="numeric" placeholder="$0"></label>
@@ -422,7 +422,7 @@ legend{font-weight:600;font-size:.93rem;margin-bottom:.45rem}
 <p id="diff" aria-live="polite">Enter both prices to compare, or try an example.</p>
 <button class="cta" data-start>Get my cash offer</button>
 </div></div>
-<p class="estimate-note">Estimates exclude mortgage payoff, liens and taxes. Blank expenses count as $0. Example figures are illustrative.</p>
+<p class="estimate-note">Estimates exclude mortgage payoff, liens and taxes. Blank expenses count as $0. The fixer-upper example assumes $20,000 in repairs and cleanup before listing. Figures are illustrative and do not represent an actual offer.</p>
 </section>
 <section class="reviews wrap pad" aria-label="Homeowner reviews">
  <div class="kicker">From Toledo homeowners</div>
@@ -564,7 +564,7 @@ fields.forEach(field=>{
 get('clear').onclick=()=>{fields.forEach(f=>f.value='');calculate();fields[0].focus()};
 
 get('example').onclick=()=>{
- [200000,12000,10000,175000].forEach((v,i)=>fields[i].value=dollars(v));
+ [200000,20000,10000,175000].forEach((v,i)=>fields[i].value=dollars(v));
  calculate(true);
 };
 const timingButtons=document.querySelectorAll('.timing button');
